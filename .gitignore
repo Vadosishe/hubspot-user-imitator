@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.enc
+hubspot_simulator/profiles/
+hubspot_simulator/logs/
+hubspot_simulator/videos/
+.DS_Store
